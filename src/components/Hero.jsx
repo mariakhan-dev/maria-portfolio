@@ -5,8 +5,6 @@ function Hero() {
       <div className="hero-orb hero-orb-one" /><div className="hero-orb hero-orb-two" />
       <div className="hero-inner">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-line" /> FULL-STACK DEVELOPER <span className="eyebrow-line" /></div>
-          <div className="availability"><span /> Available for selected projects</div>
           <h1>I build digital<br /><em>experiences</em><br />that make an impact<span className="hero-period">.</span></h1>
           <p className="hero-intro">I'm Maria Khan — a full-stack developer turning ideas into thoughtful, functional web products. From polished interfaces to the systems behind them, I build with purpose.</p>
           <div className="hero-actions"><a className="button-primary" href="#projects">Explore my work <span>↗</span></a><a className="button-secondary" href="#contact">Let’s create something <span>↗</span></a></div>
