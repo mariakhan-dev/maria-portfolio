@@ -207,3 +207,9 @@
 @media(min-width:761px) and (max-width:1100px){
   .project-systems-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Simplify the hero after removing its eyebrow and availability badge. */
+.hero-section{padding-top:112px}
+.hero-copy h1{margin-top:0}
+.skill-card-top{justify-content:flex-start}
+@media(max-width:680px){.hero-section{padding-top:88px}}
