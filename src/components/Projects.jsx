@@ -151,7 +151,7 @@ function Projects() {
       subtitle: 'Offline-First Clinic Management System',
       description:
         'A Windows desktop clinic management system for patient records, appointments, queue management, visit notes, billing, reports and local backups.',
-      showcase: '/projects/eaglenest-clinic/eaglenest-clinic-main.png',
+      showcase: '/projects/eaglenest-clinic/eaglenest-clinic-main.svg',
       downloadUrl: 'https://github.com/mariakhan-dev/eaglenest-clinic/releases/download/v0.1.0/EagleNest-Clinic-Setup-v0.1.0.exe',
       stack: ['Tauri', 'React', 'TypeScript', 'Rust', 'SQLite'],
       highlights: ['Offline-First', 'Patient Management', 'Appointments & Queue', 'Billing & Reports'],
