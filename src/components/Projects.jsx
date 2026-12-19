@@ -143,6 +143,20 @@ function Projects() {
         },
       ],
     },
+    {
+      id: 'eaglenest-clinic',
+      number: '03',
+      label: 'Windows Desktop App',
+      title: 'EagleNest Clinic',
+      subtitle: 'Offline-First Clinic Management System',
+      description:
+        'A Windows desktop clinic management system for patient records, appointments, queue management, visit notes, billing, reports and local backups.',
+      showcase: '/projects/eaglenest-clinic/eaglenest-clinic-main.png',
+      downloadUrl: 'https://github.com/mariakhan-dev/eaglenest-clinic/releases/download/v0.1.0/EagleNest-Clinic-Setup-v0.1.0.exe',
+      stack: ['Tauri', 'React', 'TypeScript', 'Rust', 'SQLite'],
+      highlights: ['Offline-First', 'Patient Management', 'Appointments & Queue', 'Billing & Reports'],
+      systems: [],
+    },
   ]
 
   const openProject = (project) => setSelectedProject(project)
@@ -225,6 +239,7 @@ function Projects() {
                       {project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Live Demo ↗</a>}
                       {project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Watch Demo ▶</a>}
                       {project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>GitHub ↗</a>}
+                      {project.downloadUrl && <a href={project.downloadUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Download for Windows ↓</a>}
                     </div>
                     <div className="project-card-bottom">
                       <span className="project-stack-preview">{project.stack.slice(0,3).join(' · ')}</span>
@@ -340,6 +355,16 @@ function Projects() {
                         className="rounded-full border border-black/10 bg-white px-5 py-3 text-sm font-black transition hover:border-orange-600 hover:text-orange-600"
                       >
                         GitHub ↗
+                      </a>
+                    )}
+                    {selectedProject.downloadUrl && (
+                      <a
+                        href={selectedProject.downloadUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="rounded-full bg-orange-600 px-5 py-3 text-sm font-black text-white transition hover:-translate-y-0.5 hover:bg-orange-700"
+                      >
+                        Download for Windows (.exe) ↓
                       </a>
                     )}
                   </div>
