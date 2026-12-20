@@ -1,17 +1,65 @@
 function Skills() {
   const groups = [
-    { n:'01', title:'Frontend', text:'Interfaces that feel clear, responsive and intuitive.', tags:['React','JavaScript','HTML','CSS','Tailwind CSS'] },
-    { n:'02', title:'Backend & data', text:'Application logic, APIs, authentication and structured data.', tags:['PHP','Laravel','MySQL','REST APIs','Database Design'] },
-    { n:'03', title:'AI & integrations', text:'Connecting products with useful external services.', tags:['Groq AI','AI APIs','Stripe','Cloudinary','Third-party APIs'] },
-    { n:'04', title:'Mobile & connected systems', text:'Experience building alongside native Android applications.', tags:['Kotlin','Android','GPS','QR Integration','Firebase'] },
+    {
+      n: '01',
+      title: 'Frontend',
+      text: 'Interfaces that feel clear, responsive, and polished on every screen.',
+      tags: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'],
+    },
+    {
+      n: '02',
+      title: 'Backend & data',
+      text: 'Application logic, APIs, authentication, and structured data you can trust.',
+      tags: ['PHP', 'Laravel', 'MySQL', 'REST APIs', 'Database Design'],
+    },
+    {
+      n: '03',
+      title: 'Desktop & systems',
+      text: 'Practical software beyond the browser, built for real workflows.',
+      tags: ['Tauri', 'Rust', 'SQLite', 'Offline-first', 'Local backups'],
+    },
+    {
+      n: '04',
+      title: 'AI & integrations',
+      text: 'Useful product features powered by the right services and APIs.',
+      tags: ['Groq AI', 'Stripe', 'Cloudinary', 'Kotlin / Android', 'GPS & QR'],
+    },
   ]
+
   return (
     <section id="skills" className="skills-section section-shell">
-      <div className="section-kicker"><span>02 / WHAT I BRING</span><i /></div>
-      <div className="skills-heading"><div><p className="section-label">SKILLS & CAPABILITIES</p><h2>A versatile stack.<br /><em>One clear purpose.</em></h2></div><p>I bring the pieces together to build complete digital products — from the first interface to the data and workflows powering it.</p></div>
-      <div className="skill-grid">{groups.map(g => <article className="skill-card" key={g.n}><div className="skill-card-top"><span>{g.n}</span></div><h3>{g.title}</h3><p>{g.text}</p><div className="skill-tags">{g.tags.map(t => <span key={t}>{t}</span>)}</div></article>)}</div>
-      <div className="skills-footnote">Always learning. Always building.</div>
+      <div className="section-kicker"><span>02 / What I bring</span><i /></div>
+
+      <div className="skills-heading">
+        <div>
+          <p className="section-label">Skills &amp; capabilities</p>
+          <h2>A versatile stack.<br /><em>One clear purpose.</em></h2>
+        </div>
+        <p>From the first screen to the database behind it.</p>
+      </div>
+
+      <div className="skill-grid">
+        {groups.map((group) => (
+          <article className="skill-card" key={group.n}>
+            <div className="skill-card-top">
+              <span>{group.n}</span>
+              <span className="skill-card-rule" aria-hidden="true" />
+            </div>
+            <h3>{group.title}</h3>
+            <p>{group.text}</p>
+            <div className="skill-tags">
+              {group.tags.map((tag) => <span key={tag}>{tag}</span>)}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div className="skills-footnote">
+        <span className="skills-footnote-dot" aria-hidden="true" />
+        Always learning. Always building.
+      </div>
     </section>
   )
 }
+
 export default Skills

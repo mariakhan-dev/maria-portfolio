@@ -1,25 +1,77 @@
 function Hero() {
-  const tech = ['Laravel', 'React', 'PHP', 'MySQL', 'JavaScript', 'REST APIs']
+  const tech = ['React', 'Laravel', 'PHP', 'Tauri', 'Rust', 'MySQL']
+
   return (
     <section id="top" className="hero-section">
-      <div className="hero-orb hero-orb-one" /><div className="hero-orb hero-orb-two" />
+      <div className="hero-orb hero-orb-one" aria-hidden="true" />
+      <div className="hero-orb hero-orb-two" aria-hidden="true" />
+      <div className="hero-gridlines" aria-hidden="true" />
+
       <div className="hero-inner">
         <div className="hero-copy">
-          <h1>I build digital<br /><em>experiences</em><br />that make an impact<span className="hero-period">.</span></h1>
-          <p className="hero-intro">I'm Maria Khan, a full-stack developer turning ideas into thoughtful, functional web products. From polished interfaces to the systems behind them, I build with purpose.</p>
-          <div className="hero-actions"><a className="button-primary" href="#projects">Explore my work <span>↗</span></a><a className="button-secondary" href="#contact">Let’s create something <span>↗</span></a></div>
-          <div className="hero-tech"><span>MY TOOLKIT</span><div>{tech.map(t => <b key={t}>{t}</b>)}</div></div>
+          <p className="hero-eyebrow">
+            <span className="hero-eyebrow-line" aria-hidden="true" />
+            Full-stack developer / Pakistan
+          </p>
+
+          <h1>
+            Clean software,
+            <br />
+            <em>real impact</em><span className="hero-period">.</span>
+          </h1>
+
+          <p className="hero-intro">
+            I build web apps, desktop tools and connected systems with clear interfaces,
+            reliable backend logic and practical workflows.
+          </p>
+
+          <div className="hero-actions">
+            <a className="button-primary" href="#projects">
+              See my work <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a className="button-secondary" href="#contact">
+              Contact me <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div className="hero-tech">
+            <span>Stack</span>
+            <div>
+              {tech.map((item) => (
+                <b key={item}>{item}</b>
+              ))}
+            </div>
+          </div>
         </div>
+
         <div className="hero-art">
-          <div className="hero-image-frame"><div className="hero-image-wash" /><img src="/images/maria-developer.png" alt="Portrait used in Maria Khan's developer portfolio" /></div>
-          <div className="hero-note note-top"><span className="note-icon">✳</span><span>Thoughtful design<br /><strong>Reliable development</strong></span></div>
-          <div className="hero-note note-bottom"><span className="code-symbol">&lt;/&gt;</span><span><strong>From idea to launch</strong><br />Full-stack development</span></div>
-          <div className="hero-stamp">DESIGN<br />×<br />DEVELOP</div>
-          <span className="hero-spark spark-one">✳</span><span className="hero-spark spark-two">✦</span>
+          <div className="hero-image-frame">
+            <div className="hero-image-wash" aria-hidden="true" />
+            <img src="/images/maria-developer.png" alt="Portrait of Maria Khan" loading="eager" />
+            <div className="hero-frame-badge">
+              <span className="hero-frame-badge-dot" aria-hidden="true" />
+              Available for freelance work
+            </div>
+          </div>
+
+          <div className="hero-note note-top">
+            <span className="note-icon" aria-hidden="true">&#10022;</span>
+            <span>Thoughtful design<br /><strong>Reliable development</strong></span>
+          </div>
+          <div className="hero-note note-bottom">
+            <span className="code-symbol" aria-hidden="true">&lt;/&gt;</span>
+            <span><strong>From idea to launch</strong><br />Full-stack development</span>
+          </div>
         </div>
       </div>
-      <div className="hero-bottomline"><span>INDEPENDENT DEVELOPER</span><span>BASED IN PAKISTAN · WORKING WORLDWIDE</span><span>SCROLL TO EXPLORE ↓</span></div>
+
+      <div className="hero-bottomline">
+        <span>Independent developer</span>
+        <span>Based in Pakistan &mdash; working worldwide</span>
+        <span>Scroll to explore &darr;</span>
+      </div>
     </section>
   )
 }
+
 export default Hero

@@ -1,24 +1,44 @@
 function About() {
   return (
     <section id="about" className="about-section section-shell">
-      <div className="section-kicker"><span>01 / A LITTLE INTRODUCTION</span><i /></div>
+      <div className="section-kicker"><span>01 / About</span><i /></div>
+
       <div className="about-grid">
         <div className="about-visual">
-          <div className="about-photo"><img src="/images/maria-developer.png" alt="Maria Khan" /></div>
-          <div className="about-caption"><span>THE PERSON BEHIND THE CODE</span><b>Curious mind. Practical builder.</b></div>
-          <div className="about-deco">M<span>✳</span></div>
+          <div className="about-photo">
+            <img src="/images/maria-developer.png" alt="Maria Khan" loading="lazy" />
+          </div>
+          <div className="about-caption">
+            <span>Developer</span>
+            <b>Maria Khan</b>
+          </div>
+          <div className="about-deco" aria-hidden="true">M<span>k</span></div>
         </div>
+
         <div className="about-copy">
-          <p className="section-label">HELLO, I'M MARIA</p>
-          <h2>Good ideas deserve<br /><em>great execution.</em></h2>
-          <p className="about-lead">I’m a full-stack web developer who enjoys bringing useful ideas to life — combining clean interfaces with thoughtful backend engineering.</p>
-          <p>I work across frontend, backend, databases and integrations. My projects include an AI-powered e-commerce platform and a connected attendance system with web portals and an Android app.</p>
-          <p>I care about the details people notice and the foundations they don't: usability, maintainable code, reliable workflows and products that solve real problems.</p>
-          <div className="about-tags"><span>Frontend & backend</span><span>Product thinking</span><span>Continuous learning</span></div>
-          <a className="text-link" href="#contact">A project in mind? Let’s talk <span>↗</span></a>
+          <p className="section-label">Hello</p>
+          <h2>Clear thinking.<br /><em>Solid builds.</em></h2>
+          <p className="about-lead">
+            I turn ideas into maintainable software — simple on the surface, strong underneath.
+          </p>
+          <p>
+            I work across frontend, backend, databases and integrations. My projects include web
+            platforms, an Android-connected attendance system and an offline-first Windows clinic app.
+          </p>
+
+          <div className="about-values">
+            <div className="about-value"><b>Focus</b><span>Useful products, clean interfaces, dependable workflows.</span></div>
+            <div className="about-value"><b>Stack</b><span>React, Laravel, PHP, Tauri, Rust and SQLite.</span></div>
+            <div className="about-value"><b>Approach</b><span>Build carefully, test the real flow, keep things maintainable.</span></div>
+          </div>
+
+          <a className="text-link" href="#contact">
+            Let&apos;s talk <span aria-hidden="true">&rarr;</span>
+          </a>
         </div>
       </div>
     </section>
   )
 }
+
 export default About
