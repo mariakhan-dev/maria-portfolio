@@ -47,7 +47,7 @@ function Hero() {
         <div className="hero-art">
           <div className="hero-image-frame">
             <div className="hero-image-wash" aria-hidden="true" />
-            <img src="/images/maria-developer.png" alt="Portrait of Maria Khan" loading="eager" />
+            <img src="/images/maria-developer.webp" alt="Portrait of Maria Khan" loading="eager" fetchPriority="high" />
             <div className="hero-frame-badge">
               <span className="hero-frame-badge-dot" aria-hidden="true" />
               Available for freelance work
