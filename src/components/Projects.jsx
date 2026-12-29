@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 function Projects() {
   const [selectedProject, setSelectedProject] = useState(null)
   const [selectedImage, setSelectedImage] = useState(null)
+  const previousBodyOverflow = useRef('')
 
   const projects = [
     {
@@ -162,9 +163,15 @@ function Projects() {
   const closeImage = () => setSelectedImage(null)
 
   useEffect(() => {
-    document.body.style.overflow = selectedProject || selectedImage ? 'hidden' : 'auto'
-    return () => {
-      document.body.style.overflow = 'auto'
+    const modalIsOpen = Boolean(selectedProject || selectedImage)
+
+    if (modalIsOpen) {
+      if (document.body.style.overflow !== 'hidden') {
+        previousBodyOverflow.current = document.body.style.overflow
+      }
+      document.body.style.overflow = 'hidden'
+    } else {
+      document.body.style.overflow = previousBodyOverflow.current
     }
   }, [selectedProject, selectedImage])
 
@@ -329,7 +336,7 @@ function Projects() {
               <div className="project-tech-panel">
                 <div>
                   <p className="project-tech-kicker">Technology stack</p>
-                  <h3>Built with practical, production-ready tools.</h3>
+                  <h3>A focused stack chosen for reliability and maintainability.</h3>
                 </div>
                 <div className="project-tech-list">
                   {selectedProject.stack.map((technology) => <span key={technology}>{technology}</span>)}
