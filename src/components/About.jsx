@@ -6,11 +6,11 @@ function About() {
       <div className="about-grid">
         <div className="about-visual">
           <div className="about-photo">
-            <img src="/images/maria-developer.webp" alt="Maria Khan" loading="lazy" />
+            <img src="/images/about-workspace.svg" alt="Illustration of a developer workspace with code on a laptop" loading="lazy" />
           </div>
           <div className="about-caption">
-            <span>Developer</span>
-            <b>Maria Khan</b>
+            <span>Behind the code</span>
+            <b>Ideas into software</b>
           </div>
           <div className="about-deco" aria-hidden="true">M<span>k</span></div>
         </div>
