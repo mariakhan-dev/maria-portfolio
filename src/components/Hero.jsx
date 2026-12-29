@@ -15,27 +15,26 @@ function Hero() {
           </p>
 
           <h1>
-            Clean software,
+            Software built
             <br />
-            <em>real impact</em><span className="hero-period">.</span>
+            <em>with purpose</em><span className="hero-period">.</span>
           </h1>
 
           <p className="hero-intro">
-            I build web apps, desktop tools and connected systems with clear interfaces,
-            reliable backend logic and practical workflows.
+            I develop web applications and desktop software using React, Laravel and modern development tools.
           </p>
 
           <div className="hero-actions">
             <a className="button-primary" href="#projects">
-              See my work <span aria-hidden="true">&rarr;</span>
+              View projects <span aria-hidden="true">&rarr;</span>
             </a>
             <a className="button-secondary" href="#contact">
-              Contact me <span aria-hidden="true">&rarr;</span>
+              Contact <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
 
           <div className="hero-tech">
-            <span>Stack</span>
+            <span>Technologies</span>
             <div>
               {tech.map((item) => (
                 <b key={item}>{item}</b>
@@ -50,24 +49,24 @@ function Hero() {
             <img src="/images/maria-developer.webp" alt="Portrait of Maria Khan" loading="eager" fetchPriority="high" />
             <div className="hero-frame-badge">
               <span className="hero-frame-badge-dot" aria-hidden="true" />
-              Available for freelance work
+              Open to opportunities
             </div>
           </div>
 
           <div className="hero-note note-top">
             <span className="note-icon" aria-hidden="true">&#10022;</span>
-            <span>Thoughtful design<br /><strong>Reliable development</strong></span>
+            <span>Frontend development<br /><strong>Backend systems</strong></span>
           </div>
           <div className="hero-note note-bottom">
             <span className="code-symbol" aria-hidden="true">&lt;/&gt;</span>
-            <span><strong>From idea to launch</strong><br />Full-stack development</span>
+            <span><strong>Web & desktop apps</strong><br />Full-stack development</span>
           </div>
         </div>
       </div>
 
       <div className="hero-bottomline">
-        <span>Independent developer</span>
-        <span>Based in Pakistan &mdash; working worldwide</span>
+        <span>Software developer</span>
+        <span>Based in Pakistan</span>
         <span>Scroll to explore &darr;</span>
       </div>
     </section>
