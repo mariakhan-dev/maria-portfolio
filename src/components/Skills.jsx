@@ -3,39 +3,39 @@ function Skills() {
     {
       n: '01',
       title: 'Frontend',
-      text: 'Interfaces that feel clear, responsive, and polished on every screen.',
+      text: 'Building responsive user interfaces.',
       tags: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'],
     },
     {
       n: '02',
       title: 'Backend & data',
-      text: 'Application logic, APIs, authentication, and structured data you can trust.',
+      text: 'Developing application logic, APIs and databases.',
       tags: ['PHP', 'Laravel', 'MySQL', 'REST APIs', 'Database Design'],
     },
     {
       n: '03',
       title: 'Desktop & systems',
-      text: 'Practical software beyond the browser, built for real workflows.',
+      text: 'Developing desktop applications and local data workflows.',
       tags: ['Tauri', 'Rust', 'SQLite', 'Offline-first', 'Local backups'],
     },
     {
       n: '04',
       title: 'AI & integrations',
-      text: 'Useful product features powered by the right services and APIs.',
+      text: 'Integrating AI services and third-party platforms.',
       tags: ['Groq AI', 'Stripe', 'Cloudinary', 'Kotlin / Android', 'GPS & QR'],
     },
   ]
 
   return (
     <section id="skills" className="skills-section section-shell">
-      <div className="section-kicker"><span>02 / What I bring</span><i /></div>
+      <div className="section-kicker"><span>02 / Skills</span><i /></div>
 
       <div className="skills-heading">
         <div>
-          <p className="section-label">Skills &amp; capabilities</p>
-          <h2>A versatile stack.<br /><em>One clear purpose.</em></h2>
+          <p className="section-label">Technical skills</p>
+          <h2>Tools I use<br /><em>to build software.</em></h2>
         </div>
-        <p>From the first screen to the database behind it.</p>
+        <p>Frontend, backend and application development.</p>
       </div>
 
       <div className="skill-grid">
@@ -56,7 +56,7 @@ function Skills() {
 
       <div className="skills-footnote">
         <span className="skills-footnote-dot" aria-hidden="true" />
-        Always learning. Always building.
+        Currently expanding my skills in AI and deep learning.
       </div>
     </section>
   )
