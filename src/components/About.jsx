@@ -9,31 +9,30 @@ function About() {
             <img src="/images/maria-developer.webp" alt="Maria Khan" loading="lazy" />
           </div>
           <div className="about-caption">
-            <span>Developer</span>
+            <span>Software Developer</span>
             <b>Maria Khan</b>
           </div>
           <div className="about-deco" aria-hidden="true">M<span>k</span></div>
         </div>
 
         <div className="about-copy">
-          <p className="section-label">Hello</p>
-          <h2>Clear thinking.<br /><em>Solid builds.</em></h2>
+          <p className="section-label">About me</p>
+          <h2>Practical solutions.<br /><em>Reliable software.</em></h2>
           <p className="about-lead">
-            I turn ideas into maintainable software — simple on the surface, strong underneath.
+            I am a computer science student focused on full-stack development.
           </p>
           <p>
-            I work across frontend, backend, databases and integrations. My projects include web
-            platforms, an Android-connected attendance system and an offline-first Windows clinic app.
+            I work with frontend and backend technologies, databases and API integrations. My projects include web applications, an Android attendance system and an offline-first Windows clinic application.
           </p>
 
           <div className="about-values">
-            <div className="about-value"><b>Focus</b><span>Useful products, clean interfaces, dependable workflows.</span></div>
-            <div className="about-value"><b>Stack</b><span>React, Laravel, PHP, Tauri, Rust and SQLite.</span></div>
-            <div className="about-value"><b>Approach</b><span>Build carefully, test the real flow, keep things maintainable.</span></div>
+            <div className="about-value"><b>Interests</b><span>Web applications and desktop software.</span></div>
+            <div className="about-value"><b>Technologies</b><span>React, Laravel, PHP, Tauri, Rust and SQL.</span></div>
+            <div className="about-value"><b>Work style</b><span>Clear requirements, careful implementation and testing.</span></div>
           </div>
 
           <a className="text-link" href="#contact">
-            Let&apos;s talk <span aria-hidden="true">&rarr;</span>
+            Get in touch <span aria-hidden="true">&rarr;</span>
           </a>
         </div>
       </div>
