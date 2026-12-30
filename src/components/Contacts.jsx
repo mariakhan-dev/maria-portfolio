@@ -1,4 +1,4 @@
-﻿import { useState } from 'react'
+import { useState } from 'react'
 
 function Contact() {
   const [form, setForm] = useState({ name: '', email: '', project: '', message: '' })
@@ -44,9 +44,9 @@ function Contact() {
 
       <div className="contact-grid">
         <div className="contact-copy">
-          <p className="section-label">Get in touch</p>
-          <h2>Have a project?<br /><em>Let&apos;s build it.</em></h2>
-          <p>Tell me what you need â€” a website, web app or desktop tool.</p>
+          <p className="section-label">Contact</p>
+          <h2>Discuss a project<br /><em>or opportunity.</em></h2>
+          <p>For project enquiries and professional opportunities, contact me by email or use the form.</p>
 
           <div className="contact-note">
             <span aria-hidden="true">&#9993;</span>
@@ -64,8 +64,8 @@ function Contact() {
 
         <form className="contact-form" onSubmit={handleSubmit}>
           <div className="form-heading">
-            <span>Contact form</span>
-            <b>Start a conversation.</b>
+            <span>Enquiry form</span>
+            <b>Send a message.</b>
           </div>
 
           <div className="form-row">
@@ -93,14 +93,14 @@ function Contact() {
 
           <label>
             Details
-            <textarea name="message" value={form.message} onChange={handleChange} required rows="4" placeholder="A short note about your project..." />
+            <textarea name="message" value={form.message} onChange={handleChange} required rows="4" placeholder="Briefly describe your enquiry..." />
           </label>
 
           <button type="submit" disabled={loading}>
             {loading ? 'Sending...' : 'Send message'} <span aria-hidden="true">&rarr;</span>
           </button>
 
-          {status === 'success' && <p className="form-success" role="status">Thank you â€” your message has been sent.</p>}
+          {status === 'success' && <p className="form-success" role="status">Thank you. Your message has been sent.</p>}
           {status === 'error' && <p className="form-error" role="alert">Could not send. Please email me directly.</p>}
         </form>
       </div>
@@ -109,4 +109,3 @@ function Contact() {
 }
 
 export default Contact
-

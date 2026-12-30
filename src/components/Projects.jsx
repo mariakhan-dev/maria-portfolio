@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 function Projects() {
   const [selectedProject, setSelectedProject] = useState(null)
   const [selectedImage, setSelectedImage] = useState(null)
+  const previousBodyOverflow = useRef('')
 
   const projects = [
     {
@@ -14,8 +15,8 @@ function Projects() {
       subtitle: 'Offline-First Clinic Management System',
       description:
         'Offline clinic software for patients, appointments, queue, billing, reports and backups.',
-      showcase: '/projects/eaglenest/showcase/eaglenest-main.png',
-      wideShowcase: '/projects/eaglenest/showcase/eaglenest-vision.png',
+      showcase: '/projects/eaglenest/showcase/eaglenest-main.webp',
+      wideShowcase: '/projects/eaglenest/showcase/eaglenest-vision.webp',
       downloadUrl: 'https://github.com/mariakhan-dev/eaglenest-clinic/releases/download/v0.1.0/EagleNest-Clinic-Setup-v0.1.0.exe',
       githubUrl: 'https://github.com/mariakhan-dev/eaglenest-clinic',
       stack: ['Tauri', 'React', 'TypeScript', 'Rust', 'SQLite'],
@@ -25,28 +26,28 @@ function Projects() {
           number: '01',
           name: 'Clinic Operations',
           type: 'Daily Workflow',
-          showcase: '/projects/eaglenest/screens/dashboard.png',
+          showcase: '/projects/eaglenest/screens/dashboard.webp',
           description:
             'A clear dashboard and workflow for day-to-day clinic activity, reminders, and queue visibility.',
           features: ['Dashboard overview', 'Queue visibility', 'Follow-up reminders', 'Fast local workflow', 'Offline-ready', 'Simple navigation'],
           screenshots: [
-            { image: '/projects/eaglenest/screens/dashboard.png', label: 'Dashboard' },
-            { image: '/projects/eaglenest/screens/reminders.png', label: 'Reminders & Queue' },
-            { image: '/projects/eaglenest/screens/template.png', label: 'Message Template' },
+            { image: '/projects/eaglenest/screens/dashboard.webp', label: 'Dashboard' },
+            { image: '/projects/eaglenest/screens/reminders.webp', label: 'Reminders & Queue' },
+            { image: '/projects/eaglenest/screens/template.webp', label: 'Message Template' },
           ],
         },
         {
           number: '02',
           name: 'Billing & Records',
           type: 'Practice Management',
-          showcase: '/projects/eaglenest/screens/billing.png',
+          showcase: '/projects/eaglenest/screens/billing.webp',
           description:
             'Billing, reports, and settings designed for practical clinic use with local data and printable records.',
           features: ['Billing', 'Reports', 'Printable records', 'Settings', 'Local SQLite data', 'Backup-ready'],
           screenshots: [
-            { image: '/projects/eaglenest/screens/billing.png', label: 'Billing' },
-            { image: '/projects/eaglenest/screens/reports.png', label: 'Reports' },
-            { image: '/projects/eaglenest/screens/settings.png', label: 'Settings & Print' },
+            { image: '/projects/eaglenest/screens/billing.webp', label: 'Billing' },
+            { image: '/projects/eaglenest/screens/reports.webp', label: 'Reports' },
+            { image: '/projects/eaglenest/screens/settings.webp', label: 'Settings & Print' },
           ],
         },
       ],
@@ -60,7 +61,7 @@ function Projects() {
       subtitle: 'QR + GPS Attendance Platform',
       description:
         'QR and GPS attendance across admin, teacher and student apps.',
-      showcase: '/projects/attendance/showcase/attendance-main.png',
+      showcase: '/projects/attendance/showcase/attendance-main.webp',
       liveUrl: 'https://smart-attendance.lovestoblog.com/',
       demoUrl: 'https://drive.google.com/file/d/1rZ4lSEaxiRHvSFmVdjo_xEitpVOwvspP/view?usp=drive_link',
       stack: ['PHP', 'MySQL', 'Kotlin', 'Android', 'QR', 'GPS'],
@@ -70,43 +71,43 @@ function Projects() {
           number: '01',
           name: 'Admin Portal',
           type: 'Web Administration',
-          showcase: '/projects/attendance/admin/admin-showcase.png',
+          showcase: '/projects/attendance/admin/admin-showcase.webp',
           description:
             'Centralized management for students, teachers, classes, subjects, and academic assignments.',
           features: ['Dashboard', 'Student management', 'Teacher management', 'Classes & subjects', 'Academic assignments', 'System settings'],
           screenshots: [
-            { image: '/projects/attendance/admin/dashboard.png', label: 'Dashboard' },
-            { image: '/projects/attendance/admin/manage-teachers.png', label: 'Teacher Management' },
+            { image: '/projects/attendance/admin/dashboard.webp', label: 'Dashboard' },
+            { image: '/projects/attendance/admin/manage-teachers.webp', label: 'Teacher Management' },
           ],
         },
         {
           number: '02',
           name: 'Teacher Portal',
           type: 'Attendance Management',
-          showcase: '/projects/attendance/teacher/teacher-showcase.png',
+          showcase: '/projects/attendance/teacher/teacher-showcase.webp',
           description:
             'Teachers can create attendance sessions, display QR codes, monitor attendance, and review session history.',
           features: ['Attendance sessions', 'Dynamic QR', 'Live monitoring', 'Attendance history', 'Session management', 'Light & dark theme'],
           screenshots: [
-            { image: '/projects/attendance/teacher/dashboard.png', label: 'Teacher Dashboard' },
-            { image: '/projects/attendance/teacher/qr-session.png', label: 'Live QR Session' },
-            { image: '/projects/attendance/teacher/attendance-history.png', label: 'Attendance History' },
-            { image: '/projects/attendance/teacher/settings-dark.png', label: 'Dark Theme' },
+            { image: '/projects/attendance/teacher/dashboard.webp', label: 'Teacher Dashboard' },
+            { image: '/projects/attendance/teacher/qr-session.webp', label: 'Live QR Session' },
+            { image: '/projects/attendance/teacher/attendance-history.webp', label: 'Attendance History' },
+            { image: '/projects/attendance/teacher/settings-dark.webp', label: 'Dark Theme' },
           ],
         },
         {
           number: '03',
           name: 'Student Android App',
           type: 'Native Kotlin App',
-          showcase: '/projects/attendance/student/student-showcase.png',
+          showcase: '/projects/attendance/student/student-showcase.webp',
           description:
             'Students scan classroom QR codes, validate their location, and access attendance information from their phones.',
           features: ['QR scanning', 'GPS validation', 'Attendance history', 'Student profile', 'Academic information', 'Native Android experience'],
           screenshots: [
-            { image: '/projects/attendance/student/splash.png', label: 'Student Portal' },
-            { image: '/projects/attendance/student/scan.png', label: 'QR Scanner' },
-            { image: '/projects/attendance/student/history.png', label: 'Attendance History' },
-            { image: '/projects/attendance/student/profile.png', label: 'Profile' },
+            { image: '/projects/attendance/student/splash.webp', label: 'Student Portal' },
+            { image: '/projects/attendance/student/scan.webp', label: 'QR Scanner' },
+            { image: '/projects/attendance/student/history.webp', label: 'Attendance History' },
+            { image: '/projects/attendance/student/profile.webp', label: 'Profile' },
           ],
         },
       ],
@@ -120,7 +121,7 @@ function Projects() {
       subtitle: 'Full-Stack AI E-Commerce Platform',
       description:
         'AI-powered storefront with admin, inventory, Stripe checkout and smart search.',
-      showcase: '/projects/novacart/showcase/novacart-main.png',
+      showcase: '/projects/novacart/showcase/novacart-main.webp',
       liveUrl: 'https://novacart-ai.alwaysdata.net/',
       demoUrl: 'https://drive.google.com/file/d/12aUIAlXDyVmilgQRupfjxPoGVEMduBeG/view?usp=drive_link',
       githubUrl: 'https://github.com/mariakhan-dev/novacart-ai',
@@ -131,26 +132,26 @@ function Projects() {
           number: '01',
           name: 'Customer Storefront',
           type: 'Shopping Experience',
-          showcase: '/projects/novacart/customer/customer-showcase.png',
+          showcase: '/projects/novacart/customer/customer-showcase.webp',
           description:
             'Product discovery, favorites, cart, checkout, and AI-assisted recommendations in a polished customer experience.',
           features: ['Modern storefront', 'Product discovery', 'Smart search', 'Favorites & cart', 'AI shopping assistant', 'Stripe checkout'],
           screenshots: [
-            { image: '/projects/novacart/customer/home.png', label: 'Home Page' },
-            { image: '/projects/novacart/customer/products.png', label: 'Products' },
-            { image: '/projects/novacart/customer/ai-assistant.png', label: 'AI Assistant' },
-            { image: '/projects/novacart/customer/product-details.png', label: 'Product Details' },
+            { image: '/projects/novacart/customer/home.webp', label: 'Home Page' },
+            { image: '/projects/novacart/customer/products.webp', label: 'Products' },
+            { image: '/projects/novacart/customer/ai-assistant.webp', label: 'AI Assistant' },
+            { image: '/projects/novacart/customer/product-details.webp', label: 'Product Details' },
           ],
         },
         {
           number: '02',
           name: 'Admin Dashboard',
           type: 'Store Management',
-          showcase: '/projects/novacart/admin/admin-showcase.png',
+          showcase: '/projects/novacart/admin/admin-showcase.webp',
           description:
             'A focused back-office workspace for products, categories, inventory, orders, and store operations.',
           features: ['Admin dashboard', 'Product management', 'Category management', 'Stock control', 'Order management', 'Store analytics'],
-          screenshots: [{ image: '/projects/novacart/admin/dashboard.png', label: 'Admin Dashboard' }],
+          screenshots: [{ image: '/projects/novacart/admin/dashboard.webp', label: 'Admin Dashboard' }],
         },
       ],
     },
@@ -162,9 +163,15 @@ function Projects() {
   const closeImage = () => setSelectedImage(null)
 
   useEffect(() => {
-    document.body.style.overflow = selectedProject || selectedImage ? 'hidden' : 'auto'
-    return () => {
-      document.body.style.overflow = 'auto'
+    const modalIsOpen = Boolean(selectedProject || selectedImage)
+
+    if (modalIsOpen) {
+      if (document.body.style.overflow !== 'hidden') {
+        previousBodyOverflow.current = document.body.style.overflow
+      }
+      document.body.style.overflow = 'hidden'
+    } else {
+      document.body.style.overflow = previousBodyOverflow.current
     }
   }, [selectedProject, selectedImage])
 
@@ -329,7 +336,7 @@ function Projects() {
               <div className="project-tech-panel">
                 <div>
                   <p className="project-tech-kicker">Technology stack</p>
-                  <h3>Built with practical, production-ready tools.</h3>
+                  <h3>A focused stack chosen for reliability and maintainability.</h3>
                 </div>
                 <div className="project-tech-list">
                   {selectedProject.stack.map((technology) => <span key={technology}>{technology}</span>)}
