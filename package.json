@@ -8,7 +8,7 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "prebuild": "npx --yes sharp-cli@6.1.2 --input \"public/**/*.png\" --output \"public/{path}/{name}.webp\" --format webp --quality 88 --chromaSubsampling 4:4:4"
+    "prebuild": "npx --yes sharp-cli@6.1.2 --input \"public/**/*.png\" --output \"public/{path}/{name}.webp\" --format webp --quality 76 --chromaSubsampling 4:4:4"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
