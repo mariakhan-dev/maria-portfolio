@@ -209,7 +209,7 @@ function Projects() {
                 className="project-card-image"
                 aria-label={`Open ${project.title} preview`}
               >
-                <img src={project.showcase} alt={`${project.title} showcase`} loading="lazy" />
+                <img src={project.showcase} alt={`${project.title} showcase`} loading="lazy" decoding="async" />
                 <span className="project-image-index">{project.number} / {project.kind}</span>
                 <span className="project-image-zoom">View preview <span aria-hidden="true">&rarr;</span></span>
               </button>
@@ -280,7 +280,7 @@ function Projects() {
                 </div>
 
                 <button className="project-detail-cover" onClick={() => openImage(selectedProject.showcase, `${selectedProject.title} overview`)} aria-label="Open full preview">
-                  <img src={selectedProject.showcase} alt={selectedProject.title} />
+                  <img src={selectedProject.showcase} alt={selectedProject.title} loading="lazy" decoding="async" />
                   <span className="project-detail-cover-hint">View full image <span aria-hidden="true">&rarr;</span></span>
                 </button>
               </div>
@@ -288,7 +288,7 @@ function Projects() {
               {selectedProject.wideShowcase && (
                 <div className="project-wide-banner">
                   <button onClick={() => openImage(selectedProject.wideShowcase, `${selectedProject.title} overview`)} aria-label="Open full banner">
-                    <img src={selectedProject.wideShowcase} alt={selectedProject.title} loading="lazy" />
+                    <img src={selectedProject.wideShowcase} alt={selectedProject.title} loading="lazy" decoding="async" />
                     <span>View full image <span aria-hidden="true">&rarr;</span></span>
                   </button>
                 </div>
@@ -307,7 +307,7 @@ function Projects() {
                   {selectedProject.systems.map((system) => (
                     <article key={system.name} className="project-system-tile">
                       <div className="project-system-tile-visual">
-                        <img src={system.showcase} alt={system.name} loading="lazy" />
+                        <img src={system.showcase} alt={system.name} loading="lazy" decoding="async" />
                         <span>{system.number} / {system.type}</span>
                       </div>
                       <div className="project-system-tile-body">
@@ -319,7 +319,7 @@ function Projects() {
                         <div className="project-system-screens">
                           {system.screenshots.map((screen) => (
                             <button key={screen.image} onClick={() => openImage(screen.image, screen.label)} aria-label={`View ${screen.label}`}>
-                              <img src={screen.image} alt={screen.label} loading="lazy" />
+                              <img src={screen.image} alt={screen.label} loading="lazy" decoding="async" />
                               <span>{screen.label}</span>
                             </button>
                           ))}
@@ -366,7 +366,7 @@ function Projects() {
               </button>
             </div>
             <div className="lightbox-body">
-              <img src={selectedImage.image} alt={selectedImage.label} />
+              <img src={selectedImage.image} alt={selectedImage.label} decoding="async" />
             </div>
             <p className="lightbox-hint">Click outside or press Esc to close</p>
           </div>
